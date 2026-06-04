@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Test your password</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <canvas id="matrix"></canvas>
+        <div class="container">
+            <h1>Test your password</h1>
+            
+            <label for="password" class="password-label">Password strength:</label>
+            <input type="text" id="password" placeholder="Enter your password">
+
+            <div class="strength-panel">
+                <div class="strength-header">
+                    <span class="strength-title">YOUR PASSWORD STRENGTH</span>
+                    <span id="strength-badge" class="strength-badge">Waiting</span>
+                </div>
+                <div class="strength-container" id="strength">
+                    <div id="strength-bar"></div>
+                </div>
+                <p class="estimate">Estimated time to crack your password: <span id="estimate-text">Unknown</span></p>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
